@@ -12,6 +12,9 @@ function StartPage() {
         <li>
           <a href="#/econplot">Escape artists</a>
         </li>
+        <li>
+          <a href="#/gapplot">Gapminder data</a>
+        </li>
       </ul>
     </div>
   );

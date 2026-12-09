@@ -28,21 +28,21 @@ function Barplot({ data, title, subtitle,source }) {
   }, [data, width]);
 
   const grid = xScale
-    .ticks(12)
-    .slice(0,55)
-    .map((count, i) => (
+    .ticks(10)
+    .slice(0,12)
+    .map((cnt, i) => (
       <g key={i}>
         <line
-          x1={xScale(count)+marginLeft}
-          x2={xScale(count)+marginLeft}
+          x1={xScale(cnt)+marginLeft}
+          x2={xScale(cnt)+marginLeft}
           y1={marginTop}
           y2={marginTop + chartHeight}
           stroke={i === 0 ? 'black' : '#605d5d'}
-          strokeWidth={i===0?"1px":"0.5px"}
+          strokeWidth={i===0?"2px":"0.5px"}
           opacity={0.2}
         />
         <text
-          x={xScale(count)+marginLeft }
+          x={xScale(cnt)+marginLeft }
           y={marginTop -5}
           textAnchor="middle"
           alignmentBaseline="central"
@@ -50,7 +50,7 @@ function Barplot({ data, title, subtitle,source }) {
           fill={i==0?"black":"#524f4f"}
           opacity={1}
         >
-          {count}
+          {cnt}
         </text>
       </g>
     ));

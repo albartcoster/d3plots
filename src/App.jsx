@@ -2,7 +2,10 @@ import { useEffect, useState } from 'react';
 import './App.css';
 import Barplot from './studentdata/Barplot';
 import EconBarplot from './econdata/Barplot';
+import Gapplot from './gapminder/Gapplot';
 import { data as econData } from './econdata/data';
+import { data as gapData } from './gapminder/data';
+
 import StartPage from './StartPage';
 
 function App() {
@@ -24,6 +27,14 @@ function App() {
     route === '#/barplot' ? (
       <>
         <Barplot />
+        {backLink}
+      </>
+    ) : route === '#/gapplot' ? (
+      <>
+        <Gapplot 
+          data={gapData}
+          title="Gapminder data"
+        />
         {backLink}
       </>
     ) : route === '#/econplot' ? (
