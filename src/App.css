@@ -12,3 +12,18 @@
 .backlink:hover {
   background: #f1f3f5;
 }
+
+/* Let the energy dashboard use the full page width instead of the
+   1126px container from index.css */
+#root:has(.energy-dashboard) {
+  width: 100%;
+}
+
+.chart-frame {
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 4px;
+  background: var(--bg);
+}
+
+

@@ -1,6 +1,6 @@
 import { scaleLinear, scaleSqrt, min, max,schemeTableau10,scaleOrdinal } from "d3";
-import { AxisBottom } from "./AxisBottom";
-import { AxisLeft } from "./AxisLeft";
+import { AxisBottom } from "../AxisBottom";
+import { AxisLeft } from "../AxisLeft";
 
 const MARGIN = { top: 40, right: 20, bottom: 50, left: 50 };
 const width = 600;

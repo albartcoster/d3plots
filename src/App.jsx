@@ -3,6 +3,7 @@ import './App.css';
 import Barplot from './studentdata/Barplot';
 import EconBarplot from './econdata/Barplot';
 import Gapplot from './gapminder/Gapplot';
+import Dashboard from './edashboard/dashboard';
 import { data as econData } from './econdata/data';
 import { data as gapData } from './gapminder/data';
 
@@ -37,7 +38,12 @@ function App() {
         />
         {backLink}
       </>
-    ) : route === '#/econplot' ? (
+    ) : route === '#/edashboard' ? (
+      <>
+        <Dashboard />
+        {backLink}
+      </>
+    )  : route === '#/econplot' ? (
       <>
         <EconBarplot
           data={econData}

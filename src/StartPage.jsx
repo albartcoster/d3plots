@@ -15,6 +15,9 @@ function StartPage() {
         <li>
           <a href="#/gapplot">Gapminder data</a>
         </li>
+             <li>
+          <a href="#/edashboard">Energy Dashboard</a>
+        </li>
       </ul>
     </div>
   );
